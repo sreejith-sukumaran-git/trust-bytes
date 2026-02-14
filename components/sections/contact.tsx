@@ -38,7 +38,7 @@ export default function Contact() {
             Contact Us to Secure <span className="text-gradient">Your IT Needs</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Ready to transform your business with cutting-edge IT solutions? Let's start the conversation.
+            Ready to transform your business with cutting-edge IT solutions? Let&apos;s start the conversation.
           </p>
         </AnimatedSection>
 
@@ -48,7 +48,7 @@ export default function Contact() {
             <AnimatedSection>
               <div className="space-y-6">
                 <div>
-                  <h3 className="text-3xl font-bold mb-6">Let's Talk</h3>
+                  <h3 className="text-3xl font-bold mb-6">Let&apos;s Talk</h3>
                   <p className="text-muted-foreground text-lg leading-relaxed mb-8">
                     Whether you need cybersecurity solutions, IT infrastructure support, or 
                     digital transformation services, our team is here to help.

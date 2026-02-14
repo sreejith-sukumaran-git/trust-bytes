@@ -52,7 +52,7 @@ export default function About() {
                 <p className="text-muted-foreground leading-relaxed">
                   Our mission is to become a leading regional IT solutions provider — delivering 
                   cutting-edge technology and digital services that empower various sectors and 
-                  accelerate the region's digital transformation.
+                  accelerate the region&apos;s digital transformation.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mt-4">
                   We aim to bring the latest innovations to the market, helping businesses unlock 
