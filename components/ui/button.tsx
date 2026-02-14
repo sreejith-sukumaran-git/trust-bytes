@@ -2,7 +2,7 @@
 
 import { ButtonHTMLAttributes, forwardRef } from 'react'
 import { cn } from '@/lib/utils'
-import { motion } from 'framer-motion'
+import { motion, MotionProps } from 'framer-motion'
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: 'default' | 'outline' | 'ghost' | 'gradient'
@@ -26,11 +26,15 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
       lg: 'h-14 px-8 text-lg',
     }
 
+    const motionProps: MotionProps = {
+      whileHover: { scale: 1.02 },
+      whileTap: { scale: 0.98 },
+    }
+
     return (
       <motion.button
         ref={ref}
-        whileHover={{ scale: 1.02 }}
-        whileTap={{ scale: 0.98 }}
+        {...motionProps}
         className={cn(baseStyles, variants[variant], sizes[size], className)}
         {...props}
       />
